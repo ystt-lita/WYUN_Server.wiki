@@ -21,19 +21,19 @@ localhostのポート8929に自動で接続します。他のデバイス上で�
 サーバーは受信するメッセージがCRLF`\r\n`で区切られているとassumeします。  
 ### クライアントからサーバーへの接続
 #### サーバー→クライアント
-[`connected`](connecting.md#%E6%8E%A5%E7%B6%9A%E7%A2%BA%E7%AB%8B%E5%BE%85%E3%81%A1%E7%8A%B6%E6%85%8B)
+[`connected`](connecting#%E6%8E%A5%E7%B6%9A%E7%A2%BA%E7%AB%8B%E5%BE%85%E3%81%A1%E7%8A%B6%E6%85%8B)
 #### クライアント→サーバー
 プレイヤー名(String)、アプリケーションID(Integer)
 ### ロビー内
 #### サーバー→クライアント
-[`joinedLobby`](in_lobby.md#joinedLobby)、[`roomList`](in_lobby.md#roomList)、[`lobbyMember`](in_lobby.md#lobbyMember)、[`leftLobby`](in_lobby.md#leftLobby)、[`exit`](in_lobby.md#exit)、[`error`](in_lobby.md#error)
+[`joinedLobby`](in_lobby#joinedLobby)、[`roomList`](in_lobby#roomList)、[`lobbyMember`](in_lobby#lobbyMember)、[`leftLobby`](in_lobby#leftLobby)、[`exit`](in_lobby#exit)、[`error`](in_lobby#error)
 #### クライアント→サーバー
-[`join`](in_lobby.md#join)、[`create`](in_lobby.md#create)、[`roomList`](in_lobby.md#roomList-1)、[`exit`](in_lobby.md#exit-1)
+[`join`](in_lobby#join)、[`create`](in_lobby#create)、[`roomList`](in_lobby#roomList-1)、[`exit`](in_lobby#exit-1)
 ### ルーム内
 #### サーバー→クライアント
-[`joinedRoom`](in_room.md#joinedRoom)、[`roomMember`](in_room.md#roomMember)、[`roomOption`](in_room.md#roomOption)、[`tell`](in_room.md#tell)、[`leftRoom`](in_room.md#leftRoom)、[`exit`](in_room.md#exit)、[`error`](in_room.md#error)
+[`joinedRoom`](in_room#joinedRoom)、[`roomMember`](in_room#roomMember)、[`roomOption`](in_room#roomOption)、[`tell`](in_room#tell)、[`leftRoom`](in_room#leftRoom)、[`exit`](in_room#exit)、[`error`](in_room#error)
 #### クライアント→サーバー
-[`broad`](in_room.md#broad)、[`tell`](in_room.md#tell-1)、[`roomMember`](in_room.md#roomMember)、[`roomOption`](in_room.md#roomOption)、[`leave`](in_room.md#leave)、[`exit`](in_room.md#exit-1)
+[`broad`](in_room#broad)、[`tell`](in_room#tell-1)、[`roomMember`](in_room#roomMember)、[`roomOption`](in_room#roomOption)、[`leave`](in_room#leave)、[`exit`](in_room#exit-1)
 ## 注意事項
 このサーバープログラムには通信の保護手段やアクセス制御が特に実装されていません。  
 公開インターネットにつながるコンピュータ上で実行した場合に生じるいかなる損害も作者は負うことができません。  
@@ -41,5 +41,4 @@ localhostのポート8929に自動で接続します。他のデバイス上で�
 ## ライセンス
 [GNU GPL v3](LICENSE)
 ## リンク
-* [Document](doument.md)
 * [WYUN Library](https://github.com/ystt-lita/WYUN_Library)

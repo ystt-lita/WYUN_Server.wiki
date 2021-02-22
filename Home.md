@@ -26,14 +26,14 @@ localhostのポート8929に自動で接続します。他のデバイス上で�
 プレイヤー名(String)、アプリケーションID(Integer)
 ### ロビー内
 #### サーバー→クライアント
-[`joinedLobby`](in_lobby#joinedLobby)、[`roomList`](in_lobby#roomList)、[`lobbyMember`](in_lobby#lobbyMember)、[`leftLobby`](in_lobby#leftLobby)、[`exit`](in_lobby#exit)、[`error`](in_lobby#error)
+[`joinedLobby`](ロビー内状態#joinedLobby)、[`roomList`](ロビー内状態#roomList)、[`lobbyMember`](ロビー内状態#lobbyMember)、[`leftLobby`](ロビー内状態#leftLobby)、[`exit`](ロビー内状態#exit)、[`error`](ロビー内状態#error)
 #### クライアント→サーバー
-[`join`](in_lobby#join)、[`create`](in_lobby#create)、[`roomList`](in_lobby#roomList-1)、[`exit`](in_lobby#exit-1)
+[`join`](ロビー内状態#join)、[`create`](ロビー内状態#create)、[`roomList`](ロビー内状態#roomList-1)、[`exit`](ロビー内状態#exit-1)
 ### ルーム内
 #### サーバー→クライアント
-[`joinedRoom`](in_room#joinedRoom)、[`roomMember`](in_room#roomMember)、[`roomOption`](in_room#roomOption)、[`tell`](in_room#tell)、[`leftRoom`](in_room#leftRoom)、[`exit`](in_room#exit)、[`error`](in_room#error)
+[`joinedRoom`](ルーム内状態#joinedRoom)、[`roomMember`](ルーム内状態#roomMember)、[`roomOption`](ルーム内状態#roomOption)、[`tell`](ルーム内状態#tell)、[`leftRoom`](ルーム内状態#leftRoom)、[`exit`](ルーム内状態#exit)、[`error`](ルーム内状態#error)
 #### クライアント→サーバー
-[`broad`](in_room#broad)、[`tell`](in_room#tell-1)、[`roomMember`](in_room#roomMember)、[`roomOption`](in_room#roomOption)、[`leave`](in_room#leave)、[`exit`](in_room#exit-1)
+[`broad`](ルーム内状態#broad)、[`tell`](ルーム内状態#tell-1)、[`roomMember`](ルーム内状態#roomMember)、[`roomOption`](ルーム内状態#roomOption)、[`leave`](in_room#leave)、[`exit`](ルーム内状態#exit-1)
 ## 注意事項
 このサーバープログラムには通信の保護手段やアクセス制御が特に実装されていません。  
 公開インターネットにつながるコンピュータ上で実行した場合に生じるいかなる損害も作者は負うことができません。  

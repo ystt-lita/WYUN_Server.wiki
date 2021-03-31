@@ -16,7 +16,7 @@ $ java -jar wyun.jar Server
 ```terminal
 $ java -jar wyun.jar App
 ```
-localhostのポート8929に自動で接続します。他のデバイス上で動くサーバーに接続することはできません。
+ホスト名`wyun_wyun_1`のポート8929に自動で接続します。hostsファイル等を適切に設定してください。
 ## 通信内容
 サーバーは受信するメッセージがCRLF`\r\n`で区切られているとassumeします。  
 ### クライアントからサーバーへの接続
